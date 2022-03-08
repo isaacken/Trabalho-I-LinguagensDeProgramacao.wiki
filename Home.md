@@ -4,7 +4,7 @@
 
 [x] Generate automatic revealed
 
-[ ] Game ending
+[x] Game ending
 
 [x] Draw hangman
 
