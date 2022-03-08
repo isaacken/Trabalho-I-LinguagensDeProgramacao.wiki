@@ -6,6 +6,6 @@
 
 [ ] Game ending
 
-[ ] Draw hangman
+[x] Draw hangman
 
 [ ] Dynamic words (API? Word list?) 
