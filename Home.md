@@ -8,4 +8,4 @@
 
 [x] Draw hangman
 
-[ ] Dynamic words (API? Word list?) 
+[x] Dynamic words with wordlist
