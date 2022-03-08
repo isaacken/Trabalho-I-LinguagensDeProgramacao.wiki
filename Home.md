@@ -2,7 +2,7 @@
 
 [x] Repeating checks
 
-[ ] Generate automatic revealed
+[x] Generate automatic revealed
 
 [ ] Game ending
 
