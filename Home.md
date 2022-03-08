@@ -1,6 +1,6 @@
 # TODO
 
-[ ] Repeating checks
+[x] Repeating checks
 
 [ ] Generate automatic revealed
 
